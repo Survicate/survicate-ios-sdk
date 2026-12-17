@@ -1,6 +1,6 @@
 ----------------------------------------------------------------
 
-This product includes 'SwiftDraw' (https://github.com/swhitty/SwiftDraw), which is released under the following license(s):
+This product includes a modified version of 'SwiftDraw' (https://github.com/swhitty/SwiftDraw), with its modules renamed to SurvicateSwiftDraw, which is released under the following license(s):
     zlib <https://github.com/swhitty/SwiftDraw/blob/main/LICENSE.txt>
 
 ----------------------------------------------------------------
